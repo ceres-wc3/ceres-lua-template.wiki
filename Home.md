@@ -1,1 +1,1 @@
-Welcome to the ceres-lua-template wiki!
+Please refer to the list of pages for additional information about Ceres.
